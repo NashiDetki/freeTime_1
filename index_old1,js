@@ -1,0 +1,62 @@
+const phrases = [
+  "послать батю за хлебом",
+  "научить кота летать",
+  "выучить все галактики и все все планеты во вселенной",
+  "научить собаку есть майонез",
+  "научится С++ и всем остальным языкам до мелочей",
+  "пойти погулять с другом на другую часть галактики",
+];
+console.log(phrases);
+
+const button = document.querySelector(".button");
+const phase = document.querySelector(".phase");
+const img = document.querySelector(".image");
+
+function getRandomNumber() {
+  return Math.floor(Math.random() * 6) + 1;
+}
+
+function getRandomImage(randomNumber) {
+  if (randomNumber === 1) {
+    img.src = `./image/${randomNumber}.gif`;
+  } else {
+    img.src = `./image/${randomNumber}.png`;
+  }
+  console.log(image.src);
+}
+
+function buttonClick() {
+  const randomNumber = getRandomNumber();
+  getRandomImage(randomNumber);
+  phase.textContent = phrases[randomNumber - 1];
+}
+
+function buttonClick() {
+  getRandomImage(getRandomNumber());
+  console.log("click");
+}
+
+button.addEventListener("click", buttonClick);
+
+// const musicMans = ["Трубодур", "Осёл", "Пэс", "кэт", "размик(петух)"];
+// console.log(musicMans);
+// console.log(musicMans[3]);
+// console.log(musicMans.length);
+
+// const mesatsGoda = [
+//   "dekabr",
+//   "oktabr",
+//   "noabr",
+//   "envar",
+//   "fevral",
+//   "aprel",
+//   "sentabr",
+//   "iul",
+//   "iun",
+//   "mart",
+//   "envar",
+//   "mai",
+// ];
+// console.log(mesatsGoda);
+// console.log(mesatsGoda.length);
+// console.log(mesatsGoda[6]);

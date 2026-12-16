@@ -1,0 +1,65 @@
+@font-face {
+  font-family: "Suisse-book";
+  src: url(./fonts/SuisseIntl-Book.woff);
+  font-weight: normal;
+}
+@font-face {
+  font-family: "Suisse-Bold";
+  src: url(./fonts/SuisseIntl-Bold.woff);
+  font-weight: bold;
+}
+
+.page {
+  background-color: blueviolet;
+  color: aqua;
+  max-width: 540px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  padding-bottom: 36px;
+  box-sizing: border-box;
+  font-family: "SuisseIntl-Book";
+}
+
+.header {
+  width: 100%;
+}
+
+.logo {
+  font-family: "Suisse-bold";
+  font-weight: bold;
+  display: inline-block;
+  width: 180px;
+  font-size: 29px;
+}
+.button {
+  display: inline-block;
+  width: 140px;
+  height: 48px;
+  border: 1px solid black;
+  border-radius: 15px;
+  padding-top: 10px;
+  box-sizing: border-box;
+  font-size: 21px;
+  cursor: pointer;
+  margin-left: 130px;
+  font-family: "Suisse-book";
+}
+
+.image {
+  width: 86%;
+  margin-top: 13px;
+  margin-bottom: 13px;
+}
+
+.advice {
+  font-size: 43px;
+  font-family: "Suisse-bold";
+  font-weight: bold;
+  line-height: 1.1;
+  margin-bottom: 73px;
+}
+.footer {
+  font-size: 16px;
+  font-weight: normal;
+}
